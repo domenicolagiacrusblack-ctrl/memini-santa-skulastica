@@ -1,9 +1,11 @@
 # Memini dal Museo
 
-Gioco web non ufficiale sulle opere del Museo Archeologico di Santa Scolastica (Bari).
-A ogni visita esce a caso uno dei 4 memini: ognuno nasconde 4 opere prese da 4 sale diverse.
-Il giocatore scrive i nomi delle opere (in qualsiasi ordine, con tolleranza per errori di battitura);
-se sono tutte giuste arriva alla pagina dei risultati con le schede delle opere.
+Caccia al tesoro non ufficiale al Museo Archeologico di Santa Scolastica (Bari).
+Ogni meme nasconde 4 opere esposte in 4 sale diverse. Il visitatore gira il museo,
+trova le opere nelle vetrine e scrive sul telefono il nome che legge sul cartellino.
+Ogni opera si controlla appena trovata; per ognuna c'è un indizio (la sala).
+I progressi restano salvati nel browser. Alla fine: tempo impiegato, codice da mostrare
+e scheda di ogni opera.
 
 ## Struttura
 - `index.html` – presentazione e regole

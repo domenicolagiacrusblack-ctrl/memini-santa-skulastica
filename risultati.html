@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Risultati · Memini dal Museo</title>
-<meta property="og:title" content="Memini dal Museo">
-<meta property="og:description" content="Quattro opere del Museo Archeologico di Santa Scolastica nascoste in un meme: le riconosci?">
+<meta name="description" content="Caccia al tesoro al Museo Archeologico di Santa Scolastica di Bari: ogni meme nasconde quattro opere esposte nelle sale. Trovale e scrivi il loro nome.">
+<meta property="og:title" content="Memini dal Museo · Caccia al tesoro a Santa Scolastica">
+<meta property="og:description" content="Dentro ogni meme ci sono quattro opere del museo. Vai a cercarle nelle sale.">
 <meta property="og:image" content="assets/memini/memino2.jpg">
-<meta name="description" content="Un gioco a meme sulle opere del Museo Archeologico di Santa Scolastica di Bari: riconosci le 4 opere nascoste in ogni memino.">
+<meta name="theme-color" content="#1c1c1e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -15,26 +16,34 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><span class="mark"><span></span></span><span><b>Memini dal Museo</b><small>Un gioco sulle opere di Santa Scolastica · Bari</small></span></a>
-  <nav><a href="index.html">Il gioco</a><a href="gioca.html?nuovo=1">Gioca</a><a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il museo ↗</a></nav>
+  <a class="brand" href="index.html"><span class="mark"><span></span></span><span><b>Memini dal Museo</b><small>Caccia al tesoro a Santa Scolastica · Bari</small></span></a>
+  <nav><a href="index.html#come">Come si gioca</a><a href="gioca.html">La mia caccia</a><a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il museo ↗</a></nav>
 </div></header>
 <section class="res-hero"><div class="wrap">
-  <div class="kicker">Risultati</div>
+  <div class="kicker" id="res-kicker">Caccia completata</div>
   <h1 id="res-titolo"></h1>
   <p id="res-sotto"></p>
+  <div class="codice" id="codice" hidden>
+    <small>Il tuo codice</small>
+    <b id="codice-val"></b>
+    <span>Se partecipi a una caccia organizzata, mostralo all'ingresso.</span>
+  </div>
   <div class="score" id="score"></div>
 </div></section>
 <main class="wrap">
+  <h2 class="sec" style="margin-top:40px">Dove erano</h2>
   <div class="cards" id="cards"></div>
   <div class="center">
-    <img id="res-img" alt="Il memino" style="max-width:420px;width:100%;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.15);margin-bottom:28px"><br>
-    <a class="btn" href="gioca.html?nuovo=1">Gioca con un altro memino →</a>
-    <button class="btn ghost share" id="condividi" type="button">Condividi</button>
+    <img id="res-img" class="res-img" alt="Il meme">
+    <div class="actions center-actions">
+      <a class="btn" href="gioca.html?nuovo=1">Gioca con un altro meme →</a>
+      <button class="btn ghost" id="condividi" type="button">Condividi</button>
+    </div>
   </div>
 </main>
 <script src="data.js"></script><script src="app.js"></script><script>avviaRisultati()</script>
 <footer><div class="wrap">
-  <p><strong>Progetto non ufficiale</strong>, ideato per far scoprire le collezioni del Museo Archeologico di Santa Scolastica (Bari). Non è affiliato al museo né alla Città Metropolitana di Bari. Le fotografie delle opere vengono dal <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">sito ufficiale del museo</a> e restano dei rispettivi titolari.</p>
+  <p><strong>Gioco non ufficiale</strong>, fatto per girare il Museo Archeologico di Santa Scolastica con un motivo in più. Non è legato al museo né alla Città Metropolitana di Bari. Le foto delle opere vengono dal <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">sito ufficiale del museo</a> e appartengono ai loro titolari.</p>
   <p>Memini dal Museo · 2026</p>
 </div></footer>
 </body></html>

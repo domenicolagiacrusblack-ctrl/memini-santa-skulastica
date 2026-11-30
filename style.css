@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 :root{
   --oro:#e2b13c; --oro-scuro:#b8891d; --ink:#1c1c1e; --testo:#333; --grigio:#6b6b6b;
   --carta:#f7f4ee; --linea:#e6e0d4; --ok:#2f8a5b; --ko:#c0392b; --raggio:14px;
@@ -110,3 +111,46 @@ footer p{margin:0;max-width:70ch}
   .card{grid-template-columns:1fr}
   .card img{height:220px}
 }
+
+/* ---------- v2: caccia al tesoro ---------- */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.ghost{color:#fff}
+.hero-note{font-size:14px!important;color:#a9a59c!important;margin:16px 0 0!important}
+.lead{margin:-8px 0 18px;color:var(--grigio);max-width:62ch}
+.steps.four{grid-template-columns:repeat(4,1fr)}
+.meme-col{position:sticky;top:96px}
+.meme-hint{font-size:13px;color:var(--grigio);text-align:center;margin:10px 0 0}
+.progress{display:flex;align-items:center;gap:14px;margin:0 0 22px}
+.progress .bar{flex:1;height:10px;background:var(--carta);border-radius:99px;overflow:hidden;border:1px solid var(--linea)}
+.progress .bar i{display:block;height:100%;width:0;background:var(--oro);transition:width .4s}
+.progress span{font-weight:700;font-size:14px;color:var(--ink);white-space:nowrap}
+.slot{padding:14px 0;border-bottom:1px solid var(--linea);margin:0}
+.slot:last-of-type{border-bottom:0}
+.row{display:flex;gap:8px}
+.row input{flex:1;min-width:0;font:500 16px Montserrat,sans-serif;padding:12px 14px;border:2px solid var(--linea);border-radius:10px;outline:none;background:#fff}
+.row input:focus{border-color:var(--oro)}
+.slot.ok .row input{border-color:var(--ok);background:#f1faf5;color:var(--ink)}
+.slot.ok .num{background:var(--ok);color:#fff}
+.slot.ko .row input{border-color:var(--ko);animation:scuoti .35s}
+@keyframes scuoti{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.feedback{font-size:14px;margin-top:6px;min-height:1.2em}
+.slot.ok .feedback{color:var(--ok)}
+.hintbtn{padding:4px 0;font-size:13px}
+.hint{font-size:14px;color:var(--oro-scuro);font-weight:600}
+.codice{display:inline-flex;flex-direction:column;gap:4px;margin:24px auto 0;padding:16px 28px;border:2px dashed var(--oro);border-radius:14px}
+.codice small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
+.codice b{font-size:30px;letter-spacing:.08em}
+.codice span{font-size:13px;color:#bdb9b0}
+.res-hero .score{display:flex;justify-content:center}
+.res-img{max-width:420px;width:100%;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.15);margin-bottom:28px}
+.center-actions{justify-content:center}
+@media (max-width:860px){
+  .steps.four{grid-template-columns:1fr 1fr}
+  .meme-col{position:static}
+}
+@media (max-width:520px){
+  .steps.four{grid-template-columns:1fr}
+  .row .btn.small{padding:11px 14px}
+  .hero{padding:48px 0 44px}
+}
+.slot-body .hint{display:block;margin-top:4px}
