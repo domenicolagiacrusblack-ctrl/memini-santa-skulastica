@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard · Memini dal Museo</title>
+<meta name="description" content="Quattro opere del Museo Archeologico di Santa Scolastica e un genere teatrale estratti a caso: inventate una storia in quattro vignette.">
+<meta property="og:title" content="Storyboard · Memini dal Museo">
+<meta property="og:description" content="Quattro opere del museo, un genere teatrale, quattro vignette. Inventate la vostra storia.">
+<meta property="og:image" content="assets/memini/memino2.jpg">
+<meta name="theme-color" content="#1c1c1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%231c1c1e'/%3E%3Ccircle cx='20' cy='20' r='8' fill='none' stroke='%23e2b13c' stroke-width='3.5'/%3E%3C/svg%3E">
+</head>
+<body class="pagina-sb">
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="mark"><span></span></span><span><b>Memini dal Museo</b><small>Caccia al tesoro a Santa Scolastica · Bari</small></span></a>
+  <nav><a href="index.html#come">Come si gioca</a><a href="gioca.html">La mia caccia</a><a href="storyboard.html">Storyboard</a><a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il museo ↗</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="kicker">Il gioco dello storyboard</div>
+  <h1>Quattro opere, un genere, una storia da inventare.</h1>
+  <p>Premi il bottone e ti escono quattro opere del museo, ognuna da una sala diversa, più un genere teatrale. Con questi pezzi dovete raccontare una storia in quattro vignette. Un elmo apulo in un giallo, un bronzetto di Apollo in un'opera buffa: decidete voi come farli stare insieme.</p>
+  <div class="hero-cta">
+    <button class="btn" type="button" id="btn-estrai">Estrai le carte</button>
+  </div>
+  <p class="hero-note">Ti basta il telefono. Quello che scrivete resta salvato anche se chiudete la pagina.</p>
+</div></section>
+
+<section class="block sb-regole"><div class="wrap">
+  <h2 class="sec">Come si gioca</h2>
+  <h3 class="big">Da quattro reperti a una scena</h3>
+  <div class="steps four">
+    <div class="step"><div class="n">01</div><h4>Estraete</h4><p>Escono quattro opere numerate da 1 a 4 e un genere. Il genere decide il tono: con «Horror» non si ride, con «Farsa» sì.</p></div>
+    <div class="step"><div class="n">02</div><h4>Andate a vederle</h4><p>Sotto ogni opera c'è la sala in cui si trova. Guardarla dal vivo aiuta: un dettaglio sul vaso può diventare il colpo di scena.</p></div>
+    <div class="step"><div class="n">03</div><h4>Una per vignetta</h4><p>L'opera 1 entra in scena nella prima vignetta, la 2 nella seconda e così via. Dopo possono tornare quando volete.</p></div>
+    <div class="step"><div class="n">04</div><h4>Raccontate</h4><p>Per ogni vignetta scrivete cosa si vede e cosa si dicono i personaggi. Alla fine ogni gruppo legge la sua storia agli altri.</p></div>
+  </div>
+</div></section>
+
+<section class="block sb-estrazione" id="estrazione" hidden><div class="wrap">
+  <h2 class="sec">Le vostre carte</h2>
+  <div id="genere"></div>
+  <div class="sb-carte" id="carte"></div>
+
+  <div class="sb-foglio">
+    <div class="sb-campi">
+      <div><label for="sb-titolo">Titolo della storia</label><input id="sb-titolo" type="text" maxlength="80" placeholder="Per esempio: L'elmo che sapeva troppo"></div>
+      <div><label for="sb-gruppo">Nome del gruppo <span>(se giocate in tanti)</span></label><input id="sb-gruppo" type="text" maxlength="40" placeholder="Per esempio: I Peucezi in ritardo"></div>
+    </div>
+    <div class="sb-vignette" id="vignette"></div>
+  </div>
+
+  <div class="actions sb-azioni">
+    <button class="linkbtn" type="button" id="btn-cancella">Cancella tutto</button>
+  </div>
+  <p class="sb-nota">Quello che scrivete resta salvato su questo telefono, anche se chiudete la pagina.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Gioco non ufficiale</strong>, fatto per girare il Museo Archeologico di Santa Scolastica con un motivo in più. Non è legato al museo né alla Città Metropolitana di Bari. I nomi delle opere e delle sale sono quelli del <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">sito ufficiale del museo</a>.</p>
+  <p>Memini dal Museo · 2026</p>
+</div></footer>
+<script src="storyboard.js"></script><script>avviaStoryboard()</script>
+</body></html>

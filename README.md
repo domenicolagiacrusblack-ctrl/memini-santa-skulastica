@@ -11,6 +11,7 @@ e scheda di ogni opera.
 - `index.html` – presentazione e regole
 - `gioca.html` – il gioco
 - `risultati.html` – pagina dei risultati
+- `storyboard.html` + `storyboard.js` – gioco dello storyboard: 4 opere (da 4 sale diverse) e un genere teatrale estratti a caso, didascalie salvate nel browser. Opere e generi sono quelli delle urne di carta, con la stessa numerazione.
 - `data.js` – memini, opere, sale e risposte accettate (alias)
 - `app.js` – logica di gioco e confronto delle risposte
 - `assets/memini/` – le 4 immagini dei memini

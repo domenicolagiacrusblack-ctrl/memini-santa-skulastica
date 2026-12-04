@@ -156,3 +156,46 @@ footer p{margin:0;max-width:70ch}
   .hero{padding:48px 0 44px}
 }
 .slot-body .hint{display:block;margin-top:4px}
+
+/* ---------- storyboard ---------- */
+.sb-estrazione{background:var(--carta);border-top:1px solid var(--linea)}
+.sb-genere{background:var(--ink);color:#fff;border-radius:var(--raggio);padding:22px 26px;margin:8px 0 22px;display:grid;gap:2px;border-left:8px solid var(--oro)}
+.sb-genere small{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
+.sb-genere b{font-size:clamp(26px,4vw,38px);font-weight:800;line-height:1.1}
+.sb-genere span{color:#d9d6cf;font-style:italic}
+.sb-carte{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.sb-carta{background:#fff;border-radius:var(--raggio);border:1px solid var(--linea);border-left:7px solid var(--c);padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
+.sb-carta-top{display:flex;align-items:center;gap:10px}
+.sb-carta-top .num{font-style:normal;width:36px;height:36px;font-size:16px;background:var(--c);color:#fff;flex:none}
+.sb-carta-top small{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--oro-scuro);flex:1}
+.sb-carta-top span{font-size:12px;color:var(--grigio)}
+.sb-carta h4{margin:0;color:var(--ink);font-size:19px;line-height:1.25;flex:1}
+.sb-dove small{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grigio)}
+.sb-sala{font-size:13px;font-weight:600;color:var(--c)}
+.entra{animation:sb-entra .5s cubic-bezier(.2,.8,.3,1.2) both}
+@keyframes sb-entra{from{opacity:0;transform:translateY(18px) rotate(-2deg) scale(.96)}to{opacity:1;transform:none}}
+
+.sb-foglio{margin-top:36px}
+.sb-campi{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:18px}
+.sb-campi label,.sb-vign label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--grigio);margin:0 0 6px}
+.sb-campi label span{text-transform:none;letter-spacing:0;font-weight:500}
+.sb-campi input,.sb-vign textarea{width:100%;font:500 16px Montserrat,sans-serif;padding:12px 14px;border:2px solid var(--linea);border-radius:10px;background:#fff;outline:none;color:var(--ink);transition:border-color .15s}
+.sb-campi input:focus,.sb-vign textarea:focus{border-color:var(--oro)}
+.sb-vign textarea{resize:vertical;line-height:1.45}
+.sb-vignette{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.sb-vign{background:#fff;border:1px solid var(--linea);border-radius:var(--raggio);padding:16px 18px 18px}
+.sb-vign-top{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.sb-vign-top .num{font-style:normal;flex:none;background:var(--c);color:#fff}
+.sb-vign-top small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--grigio)}
+.sb-vign-top b{color:var(--ink);line-height:1.25;display:block}
+.sb-azioni{margin-top:28px}
+.sb-nota{font-size:14px;color:var(--grigio);max-width:62ch;margin:14px 0 0}
+@media (max-width:860px){
+  .sb-carte{grid-template-columns:1fr 1fr}
+  .sb-vignette,.sb-campi{grid-template-columns:1fr}
+}
+@media (max-width:420px){ .sb-carte{grid-template-columns:1fr} }
+
+.sb-invito{background:var(--carta);border-top:1px solid var(--linea)}
+.sb-invito .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.sb-invito p{margin:0;max-width:60ch}
