@@ -11,55 +11,44 @@
 <meta name="theme-color" content="#1c1c1e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%231c1c1e'/%3E%3Ccircle cx='20' cy='20' r='8' fill='none' stroke='%23e2b13c' stroke-width='3.5'/%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:Montserrat,system-ui,sans-serif;background:#1c1c1e;color:#fff;-webkit-font-smoothing:antialiased;
+    min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:24px 20px;text-align:center;overflow-x:hidden}
+  .logo{width:48px;height:48px;border-radius:50%;border:4px solid #e2b13c;display:grid;place-items:center;margin-bottom:18px}
+  .logo span{width:14px;height:14px;border-radius:50%;background:#e2b13c}
+  small.dove{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e2b13c}
+  h1{font-size:clamp(30px,5vw,52px);font-weight:800;line-height:1.1;margin:8px 0 32px}
+  .scelta{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%;max-width:760px}
+  .scelta a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    min-height:200px;padding:28px 22px;border-radius:22px;text-decoration:none;color:#1c1c1e;
+    background:#e2b13c;transition:transform .15s,background .15s}
+  .scelta a:hover{transform:translateY(-4px)}
+  .scelta a:active{transform:scale(.98)}
+  .scelta b{font-size:clamp(28px,4vw,38px);font-weight:800;line-height:1}
+  .scelta span{font-size:15px;font-weight:500;max-width:24ch;line-height:1.4}
+  .nota{margin:28px 0 0;font-size:12px;color:#8d8a83;max-width:52ch;line-height:1.5}
+  .nota a{color:inherit}
+  @media (max-width:600px){
+    h1{margin-bottom:22px}
+    .scelta{grid-template-columns:1fr;gap:14px}
+    .scelta a{min-height:0;padding:24px 18px}
+    .logo{width:40px;height:40px;margin-bottom:12px}
+    .nota{margin-top:20px}
+  }
+</style>
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><span class="mark"><span></span></span><span><b>Giochi a Santa Scolastica</b><small>Museo Archeologico · Bari</small></span></a>
-  <nav><a href="storyboard.html">Storyboard</a><a href="memini.html">Memini</a><a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il museo ↗</a></nav>
-</div></header>
-
-<section class="hero hero-scelta"><div class="wrap">
-  <div class="kicker">Museo Archeologico di Santa Scolastica · Bari</div>
+  <div class="logo" aria-hidden="true"><span></span></div>
+  <small class="dove">Museo Archeologico di Santa Scolastica · Bari</small>
   <h1>A che gioco giochiamo?</h1>
-  <p>Due modi per girare il museo con il telefono in mano. Nel primo ci si inventa una storia con le opere che escono a caso, nel secondo si vanno a cercare nelle sale.</p>
-</div></section>
-
-<main class="wrap scelta">
-  <a class="gioco" href="storyboard.html">
-    <div class="gioco-vis gioco-sb" aria-hidden="true">
-      <div class="mini-genere"><small>Genere</small><b>Opera buffa</b></div>
-      <div class="mini-carte">
-        <div style="--c:#b8891d"><i>1</i>Elmo in bronzo apulo «a pileo»</div>
-        <div style="--c:#2e6f8e"><i>2</i>Bronzetto di Apollo</div>
-        <div style="--c:#7a5f3e"><i>3</i>Macina su calcare</div>
-        <div style="--c:#3e6e3e"><i>4</i>Testa bifronte in marmo (erma)</div>
-      </div>
-    </div>
-    <div class="gioco-body">
-      <small>Gioco di narrazione</small>
-      <h2>Storyboard</h2>
-      <p>Escono quattro opere del museo e un genere teatrale. Con questi pezzi inventate una storia in quattro vignette, poi la raccontate agli altri.</p>
-      <ul><li>Meglio in gruppo</li><li>Si gioca anche seduti</li><li>Ogni gruppo legge la sua storia</li></ul>
-      <span class="btn">Gioca a Storyboard →</span>
-    </div>
-  </a>
-
-  <a class="gioco" href="memini.html">
-    <div class="gioco-vis gioco-memini"><img src="assets/memini/memino2.jpg" alt="Uno dei meme della caccia: lo starter pack dell'influencer barese"></div>
-    <div class="gioco-body">
-      <small>Caccia al tesoro</small>
-      <h2>Memini</h2>
-      <p>Ti esce un meme fatto con i pezzi del museo. Dentro ci sono quattro opere, ognuna in una sala diversa: trovale nelle vetrine e scrivi il nome che leggi sul cartellino.</p>
-      <ul><li>Da soli o in gruppo</li><li>Si gira tutto il museo</li><li>Alla fine: tempo e codice</li></ul>
-      <span class="btn">Gioca a Memini →</span>
-    </div>
-  </a>
-</main>
-
-<footer><div class="wrap">
-  <p><strong>Giochi non ufficiali</strong>, fatti per girare il Museo Archeologico di Santa Scolastica con un motivo in più. Non sono legati al museo né alla Città Metropolitana di Bari. Le foto delle opere vengono dal <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">sito ufficiale del museo</a> e appartengono ai loro titolari.</p>
-  <p>Giochi a Santa Scolastica · 2026</p>
-</div></footer>
-</body></html>
+  <nav class="scelta">
+    <a href="storyboard.html"><b>Storyboard</b><span>Inventa una storia con quattro opere estratte a caso</span></a>
+    <a href="memini.html"><b>Memini</b><span>Trova nelle sale le opere nascoste nei meme</span></a>
+  </nav>
+  <p class="nota">Giochi non ufficiali, non legati al museo né alla Città Metropolitana di Bari. <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il sito del museo ↗</a></p>
+</body>
+</html>
