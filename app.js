@@ -255,7 +255,7 @@ function avviaRisultati() {
       ? `Ho trovato le 4 opere del meme «${m.titolo}» al Museo Archeologico di Santa Scolastica in ${minuti(st.fine - st.inizio)}. Tu quanto ci metti?`
       : `Sto facendo la caccia al tesoro dei meme al Museo Archeologico di Santa Scolastica. Provala anche tu.`;
     try {
-      if (navigator.share) { await navigator.share({ title: "Memini dal Museo", text: testo, url }); return; }
+      if (navigator.share) { await navigator.share({ title: "Memini · Caccia al tesoro a Santa Scolastica", text: testo, url }); return; }
       await navigator.clipboard.writeText(testo + " " + url);
       btn.textContent = "Link copiato ✓";
     } catch (e) {}

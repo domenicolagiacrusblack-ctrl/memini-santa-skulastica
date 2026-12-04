@@ -1,6 +1,10 @@
-# Memini dal Museo
+# Giochi a Santa Scolastica
 
-Caccia al tesoro non ufficiale al Museo Archeologico di Santa Scolastica (Bari).
+Due giochi non ufficiali per il Museo Archeologico di Santa Scolastica (Bari), scelti dalla home.
+
+**Storyboard**: escono 4 opere da 4 sale diverse e un genere teatrale; il gruppo inventa una storia in 4 vignette.
+
+**Memini**: caccia al tesoro.
 Ogni meme nasconde 4 opere esposte in 4 sale diverse. Il visitatore gira il museo,
 trova le opere nelle vetrine e scrive sul telefono il nome che legge sul cartellino.
 Ogni opera si controlla appena trovata; per ognuna c'è un indizio (la sala).
