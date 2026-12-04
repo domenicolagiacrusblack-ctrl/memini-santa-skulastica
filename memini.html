@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memini · Caccia al tesoro a Santa Scolastica</title>
+<meta name="description" content="Caccia al tesoro al Museo Archeologico di Santa Scolastica di Bari: ogni meme nasconde quattro opere esposte nelle sale. Trovale e scrivi il loro nome.">
+<meta property="og:title" content="Memini dal Museo · Caccia al tesoro a Santa Scolastica">
+<meta property="og:description" content="Dentro ogni meme ci sono quattro opere del museo. Vai a cercarle nelle sale.">
+<meta property="og:image" content="assets/memini/memino2.jpg">
+<meta name="theme-color" content="#1c1c1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%231c1c1e'/%3E%3Ccircle cx='20' cy='20' r='8' fill='none' stroke='%23e2b13c' stroke-width='3.5'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="mark"><span></span></span><span><b>Memini dal Museo</b><small>Giochi al Museo di Santa Scolastica · Bari</small></span></a>
+  <nav><a href="memini.html">Memini</a><a href="gioca.html">La mia caccia</a><a href="storyboard.html">Storyboard</a><a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">Il museo ↗</a></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+  <div class="kicker">Caccia al tesoro al museo</div>
+  <h1>Dentro ogni meme ci sono quattro opere. Vai a cercarle.</h1>
+  <p>Ti diamo un meme fatto con i pezzi del Museo Archeologico di Santa Scolastica: una testa di marmo, un elmo, un vaso dipinto. Sono tutti esposti qui, ognuno in una sala diversa. Gira il museo, trovali nelle vetrine e scrivi sul telefono il nome che leggi sul cartellino.</p>
+  <div class="hero-cta">
+    <a class="btn" href="gioca.html?nuovo=1" id="cta-nuova">Inizia la caccia →</a>
+    <a class="btn ghost" href="gioca.html" id="cta-riprendi" hidden>Riprendi la tua caccia</a>
+  </div>
+  <p class="hero-note">Ti basta il telefono. I progressi restano salvati anche se chiudi la pagina.</p>
+</div></section>
+
+<section class="block" id="come"><div class="wrap">
+  <h2 class="sec">Come si gioca</h2>
+  <h3 class="big">Il meme è la tua mappa</h3>
+  <div class="steps four">
+    <div class="step"><div class="n">01</div><h4>Prendi il tuo meme</h4><p>Ne esce uno a caso. I quattro soggetti hanno un numero, da 1 a 4.</p></div>
+    <div class="step"><div class="n">02</div><h4>Cerca nelle sale</h4><p>Ogni soggetto viene da un'opera esposta in una sala diversa. Se ti blocchi, chiedi l'indizio: ti dice in quale sala guardare.</p></div>
+    <div class="step"><div class="n">03</div><h4>Scrivi cosa hai trovato</h4><p>Davanti alla vetrina scrivi il nome dell'opera, quello del cartellino. Bastano le parole principali, come «anfora» o «moneta». Gli errori di battitura passano.</p></div>
+    <div class="step"><div class="n">04</div><h4>Chiudi la caccia</h4><p>Quando le hai trovate tutte e quattro vedi il tuo tempo, un codice da mostrare e la scheda di ogni opera.</p></div>
+  </div>
+
+  <h2 class="sec" style="margin-top:52px">I quattro meme</h2>
+  <h3 class="big">Scegline uno o lascia decidere al caso</h3>
+  <p class="lead">Se siete in gruppo, prendetene uno a testa e vedete chi torna per primo all'ingresso.</p>
+  <div class="galleria" id="galleria"></div>
+
+  <h2 class="sec" style="margin-top:44px">Dove cercare</h2>
+  <p class="lead">Le opere sono sparse in queste sale. Ogni meme ne usa quattro. Tocca una sala per leggerne la scheda sul sito del museo.</p>
+  <div class="sale"><a href="https://www.museoarcheologicosantascolastica.it/index.php/it/le-sezioni/la-collezione-polese" target="_blank" rel="noopener">La collezione Polese <span aria-hidden="true">↗</span></a><a href="https://www.museoarcheologicosantascolastica.it/index.php/it/le-sezioni/antiche-genti-di-puglia-i-peucezi" target="_blank" rel="noopener">Antiche genti di Puglia: i Peucezi <span aria-hidden="true">↗</span></a><a href="https://www.museoarcheologicosantascolastica.it/index.php/it/le-sezioni/preistoria-e-protostoria-in-terra-di-bari" target="_blank" rel="noopener">Preistoria e protostoria in Terra di Bari <span aria-hidden="true">↗</span></a><a href="https://www.museoarcheologicosantascolastica.it/index.php/it/le-sezioni/iapigi-e-greci-nella-puglia-antica" target="_blank" rel="noopener">Iapigi e Greci nella Puglia antica <span aria-hidden="true">↗</span></a><a href="https://www.museoarcheologicosantascolastica.it/index.php/it/le-sezioni/archeologia-di-bari" target="_blank" rel="noopener">Archeologia di Bari <span aria-hidden="true">↗</span></a></div>
+</div></section>
+
+<script src="data.js"></script><script src="app.js"></script><script>avviaHome()</script>
+<footer><div class="wrap">
+  <p><strong>Gioco non ufficiale</strong>, fatto per girare il Museo Archeologico di Santa Scolastica con un motivo in più. Non è legato al museo né alla Città Metropolitana di Bari. Le foto delle opere vengono dal <a href="https://www.museoarcheologicosantascolastica.it/" target="_blank" rel="noopener">sito ufficiale del museo</a> e appartengono ai loro titolari.</p>
+  <p>Memini dal Museo · 2026</p>
+</div></footer>
+</body></html>

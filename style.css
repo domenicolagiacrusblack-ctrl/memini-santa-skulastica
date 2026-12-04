@@ -199,3 +199,32 @@ footer p{margin:0;max-width:70ch}
 .sb-invito{background:var(--carta);border-top:1px solid var(--linea)}
 .sb-invito .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
 .sb-invito p{margin:0;max-width:60ch}
+
+/* ---------- home: scelta del gioco ---------- */
+.hero-scelta{padding:64px 0 120px}
+.scelta{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:-80px;padding-bottom:64px;position:relative;z-index:1}
+.gioco{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:var(--testo);box-shadow:0 18px 44px rgba(0,0,0,.14);transition:transform .2s,box-shadow .2s}
+.gioco:hover{transform:translateY(-4px);box-shadow:0 26px 54px rgba(0,0,0,.2)}
+.gioco-vis{aspect-ratio:16/10;overflow:hidden;background:var(--carta)}
+.gioco-memini img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.gioco-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.gioco-body small{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--oro-scuro)}
+.gioco-body h2{margin:2px 0 8px;font-size:34px;font-weight:800;color:var(--ink)}
+.gioco-body p{margin:0 0 14px}
+.gioco-body ul{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.gioco-body li{font-size:13px;font-weight:600;background:var(--carta);border-radius:999px;padding:6px 12px;color:var(--ink)}
+.gioco-body .btn{align-self:flex-start;margin-top:auto}
+.gioco-sb{padding:22px;display:grid;grid-template-rows:auto 1fr;gap:12px;background:#efe9dc}
+.mini-genere{background:var(--ink);color:#fff;border-left:6px solid var(--oro);border-radius:10px;padding:10px 14px;transform:rotate(-1.5deg)}
+.mini-genere small{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+.mini-genere b{font-size:22px;font-weight:800}
+.mini-carte{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini-carte div{background:#fff;border-left:5px solid var(--c);border-radius:8px;padding:8px 10px;font-size:13px;font-weight:700;color:var(--ink);line-height:1.25;display:flex;gap:8px;align-items:flex-start}
+.mini-carte div:nth-child(odd){transform:rotate(1deg)}
+.mini-carte div:nth-child(even){transform:rotate(-1deg)}
+.mini-carte i{font-style:normal;flex:none;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:12px}
+@media (max-width:860px){
+  .scelta{grid-template-columns:1fr}
+  .hero-scelta{padding:48px 0 104px}
+}
+@media (max-width:420px){ .mini-carte div{font-size:12px} }

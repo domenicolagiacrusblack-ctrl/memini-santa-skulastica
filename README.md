@@ -8,7 +8,8 @@ I progressi restano salvati nel browser. Alla fine: tempo impiegato, codice da m
 e scheda di ogni opera.
 
 ## Struttura
-- `index.html` – presentazione e regole
+- `index.html` – home: scelta tra Memini e Storyboard
+- `memini.html` – presentazione e regole della caccia ai memini
 - `gioca.html` – il gioco
 - `risultati.html` – pagina dei risultati
 - `storyboard.html` + `storyboard.js` – gioco dello storyboard: 4 opere (da 4 sale diverse) e un genere teatrale estratti a caso, didascalie salvate nel browser. Opere e generi sono quelli delle urne di carta, con la stessa numerazione.
